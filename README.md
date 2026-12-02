@@ -15,6 +15,10 @@ It is informed by the personal experience of two real people, Dani and Kevin. Th
 - The warning signs that need care, and how soon
 - A short reference list
 
+## About the paid version
+
+This free Starter is the opening part of a longer, paid guide made by Kev-Dani. If you ask whether there is more, the skill may mention once that the complete HRT: Who Actually Benefits guide is available on Payhip (https://payhip.com/b/iplg7). It never brings this up on its own and never next to an urgent safety reply. There are no affiliate links or other advertising in this plugin.
+
 ## How to use it
 
 Install the plugin, start a new chat, and try one of these:

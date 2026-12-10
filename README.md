@@ -17,7 +17,7 @@ It is informed by the personal experience of two real people, Dani and Kevin. Th
 
 ## About the paid version
 
-This free Starter is the opening part of a longer, paid guide made by Kev-Dani. If you ask whether there is more, the skill may mention once that the complete HRT: Who Actually Benefits guide is available on Payhip (https://payhip.com/b/iplg7). It never brings this up on its own and never next to an urgent safety reply. There are no affiliate links or other advertising in this plugin.
+This free Starter is the opening part of a longer, paid guide made by Kev-Dani. If you ask whether there is more, the skill may mention once that the complete HRT: Who Actually Benefits guide is available from Kev-Dani on Payhip. The skill itself gives no link; you can find the complete guide here: https://payhip.com/b/iplg7 It never brings this up on its own and never next to an urgent safety reply. There are no affiliate links or other advertising in this plugin.
 
 ## How to use it
 
